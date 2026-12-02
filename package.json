@@ -171,7 +171,7 @@
     "big.js": "^7.0.1",
     "browserslist-config-erb": "^0.0.3",
     "capacitor-plugin-safe-area": "^4.0.0",
-    "capacitor-stream-http": "^0.1.0",
+    "capacitor-stream-http": "^0.2.2",
     "chalk": "^4.1.2",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
